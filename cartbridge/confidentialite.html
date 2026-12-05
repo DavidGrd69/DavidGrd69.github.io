@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CartBridge – confidentialité</title>
+<style>
+  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5c5c57; --accent:#2a5bd7; --line:#e2e2dc; --warn:#fff4d6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#a3a39e; --accent:#7ea2ff; --line:#2e2e2b; --warn:#3a3214; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 .25rem; } h2 { font-size:1.25rem; margin:2rem 0 .5rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; } a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; } th, td { text-align:left; padding:.4rem .5rem; border-bottom:1px solid var(--line); vertical-align:top; }
+  .todo { background:var(--warn); padding:0 .25rem; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>CartBridge : politique de confidentialité</h1>
+<p class="sub">Dernière mise à jour : 5 décembre 2026.</p>
+
+<h2>Qui sommes-nous</h2>
+<p>CartBridge est édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, domicilié au 60 rue François Ier, 75008 Paris. Contact : <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.dgmodules+cartbridge@gmail.com</a>.</p>
+<p>Pour les données des clients de votre boutique, vous êtes responsable du traitement ; CartBridge agit comme sous-traitant, uniquement pour transmettre ces données de votre boutique vers votre compte HubSpot.</p>
+
+<h2>Données traitées</h2>
+<table>
+<tr><th>Donnée</th><th>Usage</th><th>Où elle est conservée</th></tr>
+<tr><td>Nom, prénom, e-mail des clients</td><td>Créer ou mettre à jour le contact HubSpot</td><td>Transmis à HubSpot. Notre serveur garde aussi les données reçues de la boutique (voir « Durée de conservation ») et l'e-mail associé à chaque commande, pour relier une commande à son panier.</td></tr>
+<tr><td>Commandes : référence, montants, devise, état, date</td><td>Créer la commande HubSpot et calculer les cumuls du contact</td><td>Transmise à HubSpot. Notre serveur garde les données reçues, ainsi que les identifiants et les montants nécessaires aux cumuls.</td></tr>
+<tr><td>Paniers abandonnés : montant, devise, date, lien de reprise</td><td>Créer le panier HubSpot</td><td>Transmis à HubSpot. Notre serveur garde la dernière liste de paniers envoyée par la boutique (avec le nom, l'e-mail du client et le lien de reprise), remplacée à chaque envoi.</td></tr>
+<tr><td>Jetons d'accès HubSpot</td><td>Écrire dans votre compte HubSpot</td><td>Chiffrés sur notre serveur.</td></tr>
+<tr><td>Journal d'envoi</td><td>Renvoyer sans doublon et vous montrer ce qui est parti</td><td>Sur notre serveur.</td></tr>
+</table>
+<p>CartBridge ne lit pas les autres données de votre compte HubSpot, ne vend aucune donnée et n'utilise aucun traceur publicitaire.</p>
+
+<h2>Hébergement et sous-traitants</h2>
+<ul>
+<li>Serveur : Render, région Francfort (Allemagne).</li>
+<li>Base de données : Neon, région Francfort (Allemagne).</li>
+<li>Destination des données : HubSpot, selon la région de votre compte HubSpot.</li>
+</ul>
+
+<h2>Durée de conservation</h2>
+<p>Le journal d'envoi et les données reçues des boutiques sont conservés 12 mois après leur envoi à HubSpot. Toutes les données d'une boutique sont effacées de notre serveur 30 jours après la désinstallation du module ou de l'app HubSpot. Les données transmises à HubSpot restent dans votre compte HubSpot, sous votre contrôle.</p>
+
+<h2>Sécurité</h2>
+<ul>
+<li>Échanges chiffrés en HTTPS ; chaque envoi de la boutique est signé avec un secret propre à la boutique.</li>
+<li>Les jetons HubSpot sont chiffrés au repos.</li>
+<li>Le lien de reprise de panier ne connecte pas le client à son compte.</li>
+</ul>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez à tout moment demander au support le retrait de HubSpot de ce que CartBridge y a créé, et désinstaller l'app. Pour toute demande d'accès, de rectification ou d'effacement, écrivez à <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.dgmodules+cartbridge@gmail.com</a>. Vous pouvez aussi saisir la CNIL.</p>
+<footer>CartBridge, édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, 60 rue François Ier, 75008 Paris. <a href="../index.html">Accueil</a> · <a href="installation.html">Installation</a> · <a href="confidentialite.html">Confidentialité</a></footer>
+</main>
+</body>
+</html>

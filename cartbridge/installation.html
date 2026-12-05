@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CartBridge – installation</title>
+<style>
+  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5c5c57; --accent:#2a5bd7; --line:#e2e2dc; --warn:#fff4d6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#a3a39e; --accent:#7ea2ff; --line:#2e2e2b; --warn:#3a3214; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 .25rem; } h2 { font-size:1.25rem; margin:2rem 0 .5rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; } a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; } th, td { text-align:left; padding:.4rem .5rem; border-bottom:1px solid var(--line); vertical-align:top; }
+  .todo { background:var(--warn); padding:0 .25rem; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>CartBridge : installation</h1>
+<p class="sub">Envoie les clients, les commandes et les paniers abandonnés de votre boutique PrestaShop vers votre CRM HubSpot.</p>
+
+<h2>Ce que fait CartBridge</h2>
+<p>La synchronisation gratuite fournie par HubSpot n'envoie que les clients. CartBridge envoie aussi :</p>
+<ul>
+<li><strong>les clients</strong>, en contacts HubSpot, sans doublon (rapprochés par adresse e-mail) ;</li>
+<li><strong>les commandes</strong>, en objets Commande HubSpot rattachés au contact, avec montant, devise et étape ;</li>
+<li><strong>les paniers abandonnés</strong>, en objets Panier HubSpot, avec un lien de reprise sûr : il recharge le panier du client sans le connecter à son compte, et expire au bout de 7 jours ;</li>
+<li><strong>des cumuls sur le contact</strong> : nombre de commandes, montant total, dernière commande, dernier panier abandonné.</li>
+</ul>
+<p>Le sens est unique : de PrestaShop vers HubSpot. Rien n'est modifié dans votre boutique.</p>
+
+<h2>Prérequis</h2>
+<ul>
+<li>PrestaShop 1.7.8, 8 ou 9.</li>
+<li>Un compte HubSpot (les objets Commande et Panier sont disponibles sur tous les comptes).</li>
+<li>Un accès administrateur à la boutique et au compte HubSpot.</li>
+</ul>
+
+<h2>1. Installer le module</h2>
+<ol>
+<li>Dans l'administration PrestaShop, ouvrez <em>Modules › Gestionnaire de modules</em> et cliquez sur <em>Installer un module</em>.</li>
+<li>Déposez le fichier du module CartBridge, puis cliquez sur <em>Configurer</em>.</li>
+</ol>
+
+<h2>2. Relier la boutique à HubSpot</h2>
+<ol>
+<li>Sur la page du module, cliquez sur <strong>Relier à HubSpot</strong>.</li>
+<li>Connectez-vous à HubSpot si demandé, choisissez le compte à relier, puis acceptez les accès demandés (voir la liste ci-dessous).</li>
+<li>Vous revenez sur la page du module, qui affiche « Boutique reliée à HubSpot » et le numéro de votre compte.</li>
+</ol>
+<p>Aucune clé ni aucun mot de passe n'est à copier : la liaison se fait par OAuth, et la boutique reçoit directement son propre secret.</p>
+
+<h2>Accès demandés à HubSpot</h2>
+<table>
+<tr><th>Accès</th><th>Pourquoi</th></tr>
+<tr><td>Contacts : lecture et écriture</td><td>Créer ou mettre à jour le contact de chaque client, sans doublon.</td></tr>
+<tr><td>Propriétés des contacts : lecture et écriture</td><td>Créer les champs CartBridge (cumuls, dernière commande, dernier panier).</td></tr>
+<tr><td>Commandes : lecture et écriture</td><td>Créer et mettre à jour les commandes, et éviter les doublons.</td></tr>
+<tr><td>Paniers : lecture et écriture</td><td>Créer et mettre à jour les paniers abandonnés.</td></tr>
+</table>
+<p>CartBridge lit ces objets seulement pour retrouver ce qu'il a déjà envoyé. Il ne recopie rien de HubSpot vers PrestaShop.</p>
+
+<h2>3. Fonctionnement au quotidien</h2>
+<ul>
+<li>Chaque création ou modification de client, de commande ou de panier est mise en file dans la boutique.</li>
+<li>La file est envoyée au passage des visiteurs, au plus une fois par minute, sans ralentir les pages. Pour une boutique peu visitée, la page du module indique une adresse à appeler par une tâche planifiée (toutes les 5 minutes, par exemple).</li>
+<li>Un panier est considéré comme abandonné au bout de 60 minutes sans commande.</li>
+<li>En cas d'indisponibilité, rien n'est perdu : la boutique renvoie plus tard, et le serveur ignore ce qu'il a déjà reçu.</li>
+<li>Le bouton <em>Envoyer maintenant</em> force un envoi immédiat.</li>
+</ul>
+
+<h2>Plusieurs boutiques, copies de test</h2>
+<p>Plusieurs boutiques peuvent être reliées au même compte HubSpot : leurs commandes et paniers restent distincts, et les cumuls d'un client s'additionnent. Si vous copiez la boutique (préproduction), la copie n'envoie rien tant que vous n'avez pas indiqué, sur la page du module, s'il s'agit d'une nouvelle boutique ou de la même.</p>
+
+<h2>Déconnecter ou désinstaller</h2>
+<ul>
+<li><strong>Retirer de HubSpot ce que CartBridge a créé</strong> : sur demande écrite au support. Nous supprimons les commandes, paniers et champs créés par CartBridge, et les contacts qu'il a créés. Un contact que vous avez modifié vous-même dans HubSpot est conservé : seules les valeurs CartBridge en sont effacées.</li>
+<li><strong>Déconnecter</strong> : dans HubSpot, ouvrez les paramètres, puis <em>Intégrations › Apps connectées</em>. Sur l'app CartBridge, cliquez sur <em>Actions › Désinstaller</em>, tapez « uninstall » et confirmez. La synchronisation s'arrête ; les données déjà envoyées restent dans HubSpot, sauf si vous avez demandé leur retrait (ci-dessus).</li>
+<li><strong>Désinstaller le module</strong> : depuis le gestionnaire de modules PrestaShop. Le module prévient notre serveur, puis supprime sa file locale : ce qui n'était pas encore envoyé ne le sera pas. Faites <em>Envoyer maintenant</em> avant de désinstaller. Une réinstallation reprend la même liaison, sans doublon.</li>
+</ul>
+
+<h2>Aide</h2>
+<p>Support par écrit : <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.dgmodules+cartbridge@gmail.com</a>.</p>
+<footer>CartBridge, édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, 60 rue François Ier, 75008 Paris. <a href="../index.html">Accueil</a> · <a href="installation.html">Installation</a> · <a href="confidentialite.html">Confidentialité</a></footer>
+</main>
+</body>
+</html>
