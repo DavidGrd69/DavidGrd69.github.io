@@ -13,6 +13,8 @@
   p.sub { color:var(--muted); margin:0 0 2rem; } a { color:var(--accent); }
   table { border-collapse:collapse; width:100%; font-size:.95rem; } th, td { text-align:left; padding:.4rem .5rem; border-bottom:1px solid var(--line); vertical-align:top; }
   .todo { background:var(--warn); padding:0 .25rem; }
+  figure { margin:1rem 0 1.5rem; } figure img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; }
+  figcaption { color:var(--muted); font-size:.9rem; }
   footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
 </style>
 </head>
@@ -41,15 +43,19 @@
 <h2>1. Installer le module</h2>
 <ol>
 <li>Dans l'administration PrestaShop, ouvrez <em>Modules › Gestionnaire de modules</em> et cliquez sur <em>Installer un module</em>.</li>
-<li>Déposez le fichier du module CartBridge, puis cliquez sur <em>Configurer</em>.</li>
+<li>Déposez le fichier du module CartBridge (<code>cartbridge.zip</code>). PrestaShop affiche « Module installé ! » : cliquez sur <em>Configurer</em>.</li>
 </ol>
+<figure><img src="img/0-module-installe.png" alt="La fiche CartBridge dans le gestionnaire de modules, avec le bouton Configurer"><figcaption>CartBridge dans le gestionnaire de modules (PrestaShop 9.2.1).</figcaption></figure>
 
 <h2>2. Relier la boutique à HubSpot</h2>
 <ol>
 <li>Sur la page du module, cliquez sur <strong>Relier à HubSpot</strong>.</li>
-<li>Connectez-vous à HubSpot si demandé, choisissez le compte à relier, puis acceptez les accès demandés (voir la liste ci-dessous).</li>
-<li>Vous revenez sur la page du module, qui affiche « Boutique reliée à HubSpot » et le numéro de votre compte.</li>
+<li>HubSpot vous fait choisir le compte à relier (connectez-vous si demandé), puis vous demande d'accepter les accès (voir la liste ci-dessous).</li>
+<li>Vous revenez sur la page du module, qui affiche « Relié au compte HubSpot n° … ».</li>
 </ol>
+<figure><img src="img/1-avant-liaison.png" alt="Page du module avant la liaison : une phrase et le bouton Relier à HubSpot"><figcaption>Avant la liaison.</figcaption></figure>
+<figure><img src="img/2-apres-liaison.png" alt="Page du module après la liaison : compte relié, dernier envoi, éléments en attente"><figcaption>Au retour de HubSpot : le compte relié, le dernier envoi et ce qui attend d'être envoyé.</figcaption></figure>
+<p>Pour relier la boutique à un autre compte HubSpot, cliquez sur <em>Changer de compte HubSpot</em> : HubSpot vous refait choisir le compte.</p>
 <p>Aucune clé ni aucun mot de passe n'est à copier : la liaison se fait par OAuth, et la boutique reçoit directement son propre secret.</p>
 
 <h2>Accès demandés à HubSpot</h2>
@@ -65,18 +71,27 @@
 <h2>3. Fonctionnement au quotidien</h2>
 <ul>
 <li>Chaque création ou modification de client, de commande ou de panier est mise en file dans la boutique.</li>
-<li>La file est envoyée au passage des visiteurs, au plus une fois par minute, sans ralentir les pages. Pour une boutique peu visitée, la page du module indique une adresse à appeler par une tâche planifiée (toutes les 5 minutes, par exemple).</li>
+<li>La file est envoyée au passage des visiteurs, au plus une fois par minute, sans ralentir les pages. Pour une boutique peu visitée, ouvrez <em>Options avancées</em> sur la page du module : vous y trouvez un lien à faire appeler toutes les 5 minutes par une tâche planifiée de votre hébergeur.</li>
 <li>Un panier est considéré comme abandonné au bout de 60 minutes sans commande.</li>
 <li>En cas d'indisponibilité, rien n'est perdu : la boutique renvoie plus tard, et le serveur ignore ce qu'il a déjà reçu.</li>
-<li>Le bouton <em>Envoyer maintenant</em> force un envoi immédiat.</li>
+<li>Le bouton <em>Envoyer maintenant</em> force un envoi immédiat et dit ce qui est parti.</li>
+<li>Notre serveur se met en veille après un moment sans activité et met environ une minute à se réveiller : un premier envoi peut donc échouer, puis repartir tout seul.</li>
 </ul>
+<figure><img src="img/3-envoi.png" alt="Message 1 élément envoyé à HubSpot"><figcaption>Après <em>Envoyer maintenant</em>.</figcaption></figure>
+<figure><img src="img/4-envoi-serveur-endormi.png" alt="Message : le serveur CartBridge ne répond pas encore, nouvel essai automatique"><figcaption>Quand le serveur se réveille. « Détail pour le support » donne le code à nous transmettre si cela dure.</figcaption></figure>
+
+<h2>Noms et e-mails : 30 jours, pas plus</h2>
+<p>Pour votre sécurité et la confidentialité de vos clients, CartBridge ne conserve les noms, les e-mails et le contenu des commandes et des paniers que 30 jours après leur réception, le temps de garantir l'envoi vers HubSpot. Au-delà, un envoi ne peut plus être renvoyé depuis CartBridge ; les données déjà envoyées restent dans votre compte HubSpot.</p>
+<p>Notre serveur garde une trace technique pendant 12 mois et, tant que la boutique est reliée, les totaux par client, sans nom ni e-mail. Tout est effacé de notre serveur 30 jours après la désinstallation. Le détail est dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 
 <h2>Plusieurs boutiques, copies de test</h2>
 <p>Plusieurs boutiques peuvent être reliées au même compte HubSpot : leurs commandes et paniers restent distincts, et les cumuls d'un client s'additionnent. Si vous copiez la boutique (préproduction), la copie n'envoie rien tant que vous n'avez pas indiqué, sur la page du module, s'il s'agit d'une nouvelle boutique ou de la même.</p>
 
 <h2>Déconnecter ou désinstaller</h2>
 <ul>
-<li><strong>Retirer de HubSpot ce que CartBridge a créé</strong> : sur la page du module, cochez « Je confirme vouloir retirer ces données de HubSpot », cliquez sur <em>Retirer de HubSpot</em> et validez la confirmation. Le retrait s'exécute sur notre serveur dans les minutes qui suivent, et <em>Actualiser l'état</em> affiche ce qui a été supprimé. Il supprime les commandes, paniers et champs créés par CartBridge, et les contacts qu'il a créés. Il vaut pour toutes les boutiques reliées au même compte HubSpot. Un contact que vous avez modifié vous-même dans HubSpot est conservé : seules les valeurs CartBridge en sont effacées. La liaison reste en place : ce que vos boutiques envoient ensuite est de nouveau créé dans HubSpot. Pour tout arrêter, déconnectez aussi l'app ou désinstallez le module.</li>
+<li><strong>Retirer de HubSpot ce que CartBridge a créé</strong> : en bas de la page du module, ouvrez <em>Retirer de HubSpot les données CartBridge</em>, cliquez sur <em>Retirer de HubSpot…</em>, puis sur <em>Oui, retirer de HubSpot</em>. Le retrait s'exécute sur notre serveur ; la page suit son avancement toute seule et affiche ce qui a été supprimé. Il supprime les commandes, paniers et champs créés par CartBridge, et les contacts qu'il a créés. Il vaut pour toutes les boutiques reliées au même compte HubSpot. Un contact que vous avez modifié vous-même dans HubSpot est conservé : seules les valeurs CartBridge en sont effacées. La liaison reste en place : ce que vos boutiques envoient ensuite est de nouveau créé dans HubSpot. Pour tout arrêter, déconnectez aussi l'app ou désinstallez le module.
+<figure><img src="img/5-retrait-confirmation.png" alt="Encadré de retrait avec la confirmation dans la page"><figcaption>La confirmation, dans la page.</figcaption></figure>
+<figure><img src="img/6-retrait-termine.png" alt="Retrait terminé, avec le détail de ce qui a été supprimé"><figcaption>Le résultat, sur le banc d'essai du 7 décembre 2026.</figcaption></figure></li>
 <li><strong>Déconnecter</strong> : dans HubSpot, ouvrez les paramètres, puis <em>Intégrations › Apps connectées</em>. Sur l'app CartBridge, cliquez sur <em>Actions › Désinstaller</em>, tapez « uninstall » et confirmez. La synchronisation s'arrête ; les données déjà envoyées restent dans HubSpot, sauf si vous les avez retirées avec le bouton ci-dessus.</li>
 <li><strong>Désinstaller le module</strong> : depuis le gestionnaire de modules PrestaShop. Le module prévient notre serveur, puis supprime sa file locale : ce qui n'était pas encore envoyé ne le sera pas. Faites <em>Envoyer maintenant</em> avant de désinstaller. Une réinstallation reprend la même liaison, sans doublon.</li>
 </ul>
