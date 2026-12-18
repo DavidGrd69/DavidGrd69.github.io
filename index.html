@@ -3,15 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>David - développeur indépendant</title>
-<style>body{margin:0;background:#fafaf7;color:#1d1d1b;font:17px/1.6 system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:64px 16px}h1{font-size:1.8rem;margin:0}.sub{color:#5c5c57;margin:0 0 2rem}a{color:#2a5bd7}</style>
+<title>DG Plugins : modules et connecteurs pour boutiques en ligne</title>
+<meta name="description" content="Modules et connecteurs pour boutiques PrestaShop : synchronisation CRM, ERP et recherche.">
+<style>
+  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5c5c57; --accent:#2a5bd7; --line:#e2e2dc; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#a3a39e; --accent:#7ea2ff; --line:#2e2e2b; --card:#1e1e1c; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:56px 16px 64px; }
+  h1 { font-size:2rem; margin:0 0 .25rem; } h2 { font-size:1.25rem; margin:2.5rem 0 .75rem; }
+  p.sub { color:var(--muted); margin:0 0 2.5rem; } a { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; display:flex; flex-direction:column; }
+  .card h3 { margin:0 0 .2rem; font-size:1.15rem; } .card p { margin:.4rem 0; font-size:.95rem; }
+  .tag { display:inline-block; font-size:.78rem; padding:.05rem .5rem; border-radius:99px; border:1px solid var(--line); color:var(--muted); margin-right:.3rem; }
+  .tag.on { color:#1a7f37; border-color:#1a7f37; }
+  .card .links { margin-top:auto; padding-top:.6rem; font-size:.95rem; }
+  footer { margin-top:3.5rem; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:1rem; }
+</style>
 </head>
 <body>
 <main>
-<h1>David</h1>
-<p class="sub">Développeur indépendant</p>
-<p>Je conçois des connecteurs entre boutiques en ligne et outils de gestion de la relation client, notamment entre PrestaShop et HubSpot.</p>
-<p>Code et contact : <a href="https://github.com/DavidGrd69">github.com/DavidGrd69</a></p>
+  <h1>DG Plugins</h1>
+  <p class="sub">Modules et connecteurs pour boutiques en ligne, conçus et maintenus par David Grousseaud, développeur indépendant.</p>
+
+  <h2>Les modules</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>CartBridge</h3>
+      <p><span class="tag">PrestaShop → HubSpot</span><span class="tag on">Pilotes ouverts</span></p>
+      <p>Envoie les clients, les commandes et les paniers abandonnés de votre boutique vers HubSpot. La synchronisation gratuite de HubSpot n'envoie que les clients.</p>
+      <p>Gratuit 3 mois pour les boutiques pilotes, puis 39 € par mois et par boutique.</p>
+      <div class="links"><a href="cartbridge/installation.html">Découvrir</a> · <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">Devenir pilote</a></div>
+    </div>
+    <div class="card">
+      <h3>DoliBridge</h3>
+      <p><span class="tag">PrestaShop → Dolibarr</span><span class="tag">Bientôt</span></p>
+      <p>Relie votre boutique PrestaShop à votre ERP Dolibarr.</p>
+      <div class="links"><a href="mailto:support.dgmodules+dolibridge@gmail.com?subject=%5BDoliBridge%5D%20">Être prévenu</a></div>
+    </div>
+    <div class="card">
+      <h3>LightSearch</h3>
+      <p><span class="tag">PrestaShop</span><span class="tag">Bientôt</span></p>
+      <p>Moteur de recherche pour boutique PrestaShop.</p>
+      <div class="links"><a href="mailto:support.dgmodules+lightsearch@gmail.com?subject=%5BLightSearch%5D%20">Être prévenu</a></div>
+    </div>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Une question sur un module : écrivez à l'adresse indiquée sur sa page, ou à <a href="mailto:support.dgmodules@gmail.com">support.dgmodules@gmail.com</a> en précisant le nom du module.</p>
+
+  <footer>DG Plugins, édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017. 60 rue François Ier, 75008 Paris. TVA non applicable, art. 293 B du CGI. Site hébergé par GitHub Pages. <a href="https://github.com/DavidGrd69">GitHub</a></footer>
 </main>
 </body>
 </html>
