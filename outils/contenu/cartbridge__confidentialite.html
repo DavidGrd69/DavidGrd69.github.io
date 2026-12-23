@@ -1,0 +1,62 @@
+titre: CartBridge : politique de confidentialité | Atout Modules
+description: Quelles données CartBridge traite, où, combien de temps, et comment les faire effacer.
+module: cartbridge
+---
+<div class="lecture">
+<p class="liens"><a href="index.html">CartBridge</a><a href="installation.html">Notice</a><a href="confidentialite.html">Confidentialité</a></p>
+<h1>CartBridge : politique de confidentialité</h1>
+<p class="sub">Dernière mise à jour : 22 décembre 2026.</p>
+
+<h2>Qui sommes-nous</h2>
+<p>CartBridge est édité par Atout Modules, nom commercial de David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, domicilié au 60 rue François Ier, 75008 Paris. Contact : <a href="mailto:support.atoutmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.atoutmodules+cartbridge@gmail.com</a>.</p>
+<p>Pour les données des clients de votre boutique, vous êtes responsable du traitement ; CartBridge agit comme sous-traitant, uniquement pour transmettre ces données de votre boutique vers votre compte HubSpot.</p>
+
+<h2>Données des clients de votre boutique (CartBridge sous-traitant)</h2>
+<div class="defile"><table>
+<tr><th>Donnée</th><th>Usage</th><th>Où elle est conservée</th></tr>
+<tr><td>Nom, prénom, e-mail des clients</td><td>Créer ou mettre à jour le contact HubSpot</td><td>Transmis à HubSpot. Notre serveur en garde une copie pendant 30 jours.</td></tr>
+<tr><td>Numéro et date de création du compte client, inscription à la newsletter (oui ou non)</td><td>Reconnaître le client et décrire son compte</td><td>Reçus par notre serveur avec le client. Copie gardée 30 jours, sauf le numéro (voir « Durée de conservation »).</td></tr>
+<tr><td>Commandes : référence, montants (total, produits, port, remises), devise, état, date</td><td>Créer la commande HubSpot et calculer les cumuls du contact</td><td>Transmise à HubSpot. Notre serveur garde une copie du contenu pendant 30 jours, et plus longtemps les numéros de commande et les cumuls (voir « Durée de conservation »).</td></tr>
+<tr><td>Paniers sans commande des 30 derniers jours, pour les clients identifiés : montant, devise, date, lien de reprise</td><td>Créer le panier HubSpot</td><td>Transmis à HubSpot. Notre serveur garde la dernière liste de paniers envoyée par la boutique (avec le nom, l'e-mail du client et le lien de reprise), remplacée à chaque envoi. Un panier en est effacé au bout de 30 jours.</td></tr>
+<tr><td>Jetons d'accès HubSpot</td><td>Écrire dans votre compte HubSpot</td><td>Chiffrés sur notre serveur.</td></tr>
+<tr><td>Trace technique des envois : numéros internes, boutique, type, dates, résultat</td><td>Éviter les doublons et rechercher la cause d'un problème</td><td>Sur notre serveur, 12 mois, sans nom ni e-mail.</td></tr>
+</table></div>
+<p>CartBridge ne lit pas les autres données de votre compte HubSpot, ne vend aucune donnée et n'utilise aucun traceur publicitaire.</p>
+
+<h2>Hébergement et sous-traitants</h2>
+<ul>
+<li>Serveur : Render, région Francfort (Allemagne).</li>
+<li>Base de données : Neon, région Francfort (Allemagne).</li>
+<li>Destination des données : HubSpot, selon la région de votre compte HubSpot. HubSpot n'est pas notre sous-traitant : il traite ces données pour vous, selon le contrat qui vous lie à lui.</li>
+</ul>
+<p>Render (Render Services, Inc.) et Neon (groupe Databricks) sont des sociétés américaines. Les données sont stockées en Allemagne, mais ces sociétés peuvent y accéder depuis les États-Unis. Pour Render, ce transfert est encadré par le cadre de protection des données UE–États-Unis ou, à défaut, par les clauses contractuelles types de la Commission européenne (accord de traitement Render du 13 janvier 2025). Pour Neon : clauses contractuelles types de la Commission européenne (accord de traitement des données de Databricks, dont fait partie Neon, article 8.1, lu le 22 décembre 2026).</p>
+
+<h2>Durée de conservation</h2>
+<p>Pour votre sécurité et la confidentialité de vos clients, CartBridge ne conserve les noms, les e-mails et le contenu des commandes et des paniers que 30 jours après leur réception, le temps de garantir l'envoi vers HubSpot. Au-delà, un envoi ne peut plus être renvoyé depuis CartBridge ; les données déjà envoyées restent dans votre compte HubSpot.</p>
+<ul>
+<li><strong>30 jours</strong> : les noms, les e-mails, le contenu des commandes et des paniers, les liens de reprise et le texte des messages d'erreur. Ils sont effacés de notre serveur 30 jours après leur réception, même si l'envoi à HubSpot n'a pas abouti.</li>
+<li><strong>12 mois</strong> : la trace technique des envois, sans nom ni e-mail. Elle contient des numéros (événement, client, commande, panier, objet HubSpot), la boutique, le type, les dates et le résultat.</li>
+<li><strong>Tant que la boutique est reliée</strong> : la correspondance entre les numéros de la boutique et ceux de HubSpot, qui évite les doublons, et les cumuls par client (nombre de commandes, montant total, dernière commande, dernier panier). Le client y est désigné par une empreinte de son e-mail (SHA-256), pas par l'e-mail lui-même.</li>
+<li><strong>Après la désinstallation</strong> du module ou de l'app HubSpot : toutes les données de la boutique sont effacées de notre serveur 30 jours plus tard.</li>
+</ul>
+<p>Les données transmises à HubSpot restent dans votre compte HubSpot, sous votre contrôle.</p>
+
+<h2>Sécurité</h2>
+<ul>
+<li>Échanges chiffrés en HTTPS ; chaque envoi de la boutique est signé avec un secret propre à la boutique.</li>
+<li>Les jetons HubSpot sont chiffrés au repos.</li>
+<li>Le lien de reprise de panier ne connecte pas le client à son compte.</li>
+</ul>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez à tout moment retirer de HubSpot ce que CartBridge y a créé, avec le bouton « Retirer de HubSpot » de la page du module ou sur demande au support, et désinstaller l'app. Pour toute demande d'accès, de rectification ou d'effacement, écrivez à <a href="mailto:support.atoutmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.atoutmodules+cartbridge@gmail.com</a>. Vous pouvez aussi saisir la CNIL.</p>
+<h2>Vos données de marchand (CartBridge responsable du traitement)</h2>
+<div class="defile"><table>
+<tr><th>Données</th><th>Finalité et base légale</th><th>Durée</th></tr>
+<tr><td>Nom, e-mail, société, adresse de la boutique, compte HubSpot relié, acceptation des conditions</td><td>Fournir le service et gérer l'abonnement (exécution du contrat)</td><td>Durée de l'abonnement, puis 5 ans (prescription)</td></tr>
+<tr><td>Facturation : factures, numéro de TVA, état des paiements</td><td>Facturer et tenir la comptabilité (obligation légale) ; paiement par carte traité par Stripe, nous ne voyons pas le numéro de carte</td><td>10 ans (code de commerce)</td></tr>
+<tr><td>Échanges avec le support</td><td>Répondre à vos demandes (exécution du contrat)</td><td>3 ans après le dernier échange</td></tr>
+<tr><td>Journaux techniques du serveur (adresse IP, date, requête)</td><td>Sécurité du service (intérêt légitime)</td><td>7 jours (offre actuelle de l'hébergeur Render)</td></tr>
+</table></div>
+<p>Destinataires : Stripe (paiement), Google (messagerie du support), Render et Neon (hébergement), PrestaShop si vous achetez sur Addons. Vous pouvez demander l'accès, la rectification, l'effacement, la limitation, la portabilité de vos données ou vous opposer à un traitement fondé sur l'intérêt légitime, en écrivant au support. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+</div>

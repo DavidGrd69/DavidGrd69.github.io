@@ -3,56 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DG Plugins : modules et connecteurs pour boutiques en ligne</title>
-<meta name="description" content="Modules et connecteurs pour boutiques PrestaShop : synchronisation CRM, ERP et recherche.">
-<style>
-  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5c5c57; --accent:#2a5bd7; --line:#e2e2dc; --card:#ffffff; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#a3a39e; --accent:#7ea2ff; --line:#2e2e2b; --card:#1e1e1c; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
-  main { max-width:860px; margin:0 auto; padding:56px 16px 64px; }
-  h1 { font-size:2rem; margin:0 0 .25rem; } h2 { font-size:1.25rem; margin:2.5rem 0 .75rem; }
-  p.sub { color:var(--muted); margin:0 0 2.5rem; } a { color:var(--accent); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:16px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; display:flex; flex-direction:column; }
-  .card h3 { margin:0 0 .2rem; font-size:1.15rem; } .card p { margin:.4rem 0; font-size:.95rem; }
-  .tag { display:inline-block; font-size:.78rem; padding:.05rem .5rem; border-radius:99px; border:1px solid var(--line); color:var(--muted); margin-right:.3rem; }
-  .tag.on { color:#1a7f37; border-color:#1a7f37; }
-  .card .links { margin-top:auto; padding-top:.6rem; font-size:.95rem; }
-  footer { margin-top:3.5rem; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:1rem; }
-</style>
+<title>Atout Modules : des modules PrestaShop simples, au prix juste</title>
+<meta name="description" content="DoliBridge, CartBridge et LightSearch : trois modules PrestaShop pour relier la boutique à Dolibarr, à HubSpot, et offrir une vraie recherche. Prix affichés, sans engagement.">
+<link rel="canonical" href="https://davidgrd69.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Atout Modules">
+<meta property="og:title" content="Atout Modules : des modules PrestaShop simples, au prix juste">
+<meta property="og:description" content="DoliBridge, CartBridge et LightSearch : trois modules PrestaShop pour relier la boutique à Dolibarr, à HubSpot, et offrir une vraie recherche. Prix affichés, sans engagement.">
+<meta property="og:url" content="https://davidgrd69.github.io/">
+<meta property="og:image" content="https://davidgrd69.github.io/assets/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="assets/logos/atout-modules.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<main>
-  <h1>DG Plugins</h1>
-  <p class="sub">Modules et connecteurs pour boutiques en ligne, conçus et maintenus par David Grousseaud, développeur indépendant.</p>
+<body class="">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="large">
+<a class="marque" href="index.html"><img src="assets/logos/atout-modules.svg" alt="" width="36" height="36">Atout Modules</a>
+<nav class="menu" aria-label="Menu principal"><a href="index.html#modules">Modules</a><a href="index.html#tarifs">Tarifs</a><a href="pilotes.html">Boutiques pilotes</a><a href="a-propos.html">À propos</a></nav>
+<a class="bouton" href="mailto:support.atoutmodules@gmail.com">Me contacter</a>
+</div></header>
+<main id="contenu">
+<section class="hero"><div class="large">
+<div>
+<h1>Des modules PrestaShop simples, au prix juste.</h1>
+<p class="chapo">Votre boutique reliée à Dolibarr, à HubSpot, et une recherche qui trouve. Vous installez, vous vérifiez, vous gardez la main.</p>
+<div class="actions"><a class="bouton" href="#modules">Voir les modules</a><a class="bouton vide" href="pilotes.html">Devenir boutique pilote</a></div>
+</div>
+<div class="main">
+<a class="carte dolibridge" href="dolibridge/index.html"><span class="rang">D<svg viewBox="53 40.5 33 37" aria-hidden="true"><path fill="currentColor" d="M 69.43 40.85 C 67 46.91 53.21 54.19 53.21 63.08 C 53.21 68.74 57.27 71.57 61.32 71.57 C 64.56 71.57 67 69.95 68.21 67.53 C 67.8 71.97 66.18 75.21 62.94 77.23 L 75.91 77.23 C 72.67 75.21 71.05 71.97 70.64 67.53 C 71.86 69.95 74.29 71.57 77.53 71.57 C 81.59 71.57 85.64 68.74 85.64 63.08 C 85.64 54.19 71.86 46.91 69.43 40.85 Z M 69.43 40.85"/></svg></span><img src="assets/logos/dolibridge.svg" alt="" width="180" height="180"><b>DoliBridge</b><small>PrestaShop vers Dolibarr</small></a>
+<a class="carte cartbridge" href="cartbridge/index.html"><span class="rang">C<svg viewBox="53 40.5 33 37" aria-hidden="true"><path fill="currentColor" d="M 69.43 40.85 C 67 46.91 53.21 54.19 53.21 63.08 C 53.21 68.74 57.27 71.57 61.32 71.57 C 64.56 71.57 67 69.95 68.21 67.53 C 67.8 71.97 66.18 75.21 62.94 77.23 L 75.91 77.23 C 72.67 75.21 71.05 71.97 70.64 67.53 C 71.86 69.95 74.29 71.57 77.53 71.57 C 81.59 71.57 85.64 68.74 85.64 63.08 C 85.64 54.19 71.86 46.91 69.43 40.85 Z M 69.43 40.85"/></svg></span><img src="assets/logos/cartbridge.svg" alt="" width="180" height="180"><b>CartBridge</b><small>PrestaShop vers HubSpot</small></a>
+<a class="carte lightsearch" href="lightsearch/index.html"><span class="rang">L<svg viewBox="53 40.5 33 37" aria-hidden="true"><path fill="currentColor" d="M 69.43 40.85 C 67 46.91 53.21 54.19 53.21 63.08 C 53.21 68.74 57.27 71.57 61.32 71.57 C 64.56 71.57 67 69.95 68.21 67.53 C 67.8 71.97 66.18 75.21 62.94 77.23 L 75.91 77.23 C 72.67 75.21 71.05 71.97 70.64 67.53 C 71.86 69.95 74.29 71.57 77.53 71.57 C 81.59 71.57 85.64 68.74 85.64 63.08 C 85.64 54.19 71.86 46.91 69.43 40.85 Z M 69.43 40.85"/></svg></span><img src="assets/logos/lightsearch.svg" alt="" width="180" height="180"><b>LightSearch</b><small>Recherche instantanée</small></a>
+</div>
+</div></section>
 
-  <h2>Les modules</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>CartBridge</h3>
-      <p><span class="tag">PrestaShop → HubSpot</span><span class="tag on">Pilotes ouverts</span></p>
-      <p>Envoie les clients, les commandes et les paniers abandonnés de votre boutique vers HubSpot. La synchronisation gratuite de HubSpot n'envoie que les clients.</p>
-      <p>Gratuit 3 mois pour les boutiques pilotes, puis 39 € par mois et par boutique.</p>
-      <div class="links"><a href="cartbridge/installation.html">Découvrir</a> · <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">Devenir pilote</a></div>
-    </div>
-    <div class="card">
-      <h3>DoliBridge</h3>
-      <p><span class="tag">PrestaShop → Dolibarr</span><span class="tag">Bientôt</span></p>
-      <p>Relie votre boutique PrestaShop à votre ERP Dolibarr.</p>
-      <div class="links"><a href="mailto:support.dgmodules+dolibridge@gmail.com?subject=%5BDoliBridge%5D%20">Être prévenu</a></div>
-    </div>
-    <div class="card">
-      <h3>LightSearch</h3>
-      <p><span class="tag">PrestaShop</span><span class="tag">Bientôt</span></p>
-      <p>Moteur de recherche pour boutique PrestaShop.</p>
-      <div class="links"><a href="mailto:support.dgmodules+lightsearch@gmail.com?subject=%5BLightSearch%5D%20">Être prévenu</a></div>
-    </div>
-  </div>
+<section class="reperes" aria-label="Repères"><div class="large"><ul>
+<li><b>PrestaShop 8 et 9</b><span>Versions exactes testées, écrites sur chaque page.</span></li>
+<li><b>Prix affichés</b><span>Pas de devis à demander, pas d'engagement.</span></li>
+<li><b>Réponse sous 2 jours ouvrés</b><span>Par écrit et en français.</span></li>
+<li><b>Un seul interlocuteur</b><span>Celui qui écrit le code vous répond.</span></li>
+</ul></div></section>
 
-  <h2>Contact</h2>
-  <p>Une question sur un module : écrivez à l'adresse indiquée sur sa page, ou à <a href="mailto:support.dgmodules@gmail.com">support.dgmodules@gmail.com</a> en précisant le nom du module.</p>
+<section class="bande" id="modules"><div class="large">
+<div class="tete"><h2>Trois modules, chacun fait une chose</h2>
+<p class="chapo">Chaque module règle un problème précis de la boutique, et le fait jusqu'au bout.</p></div>
 
-  <footer>DG Plugins, édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017. 60 rue François Ier, 75008 Paris. TVA non applicable, art. 293 B du CGI. Site hébergé par GitHub Pages. <a href="https://github.com/DavidGrd69">GitHub</a></footer>
+<article class="fiche dolibridge">
+<div class="vue"><img src="assets/img/dolibridge-journal.webp" width="1164" height="760" loading="lazy" alt="Le journal de DoliBridge : une ligne par envoi, avec son état et ce qui a été créé dans Dolibarr"></div>
+<div class="texte"><div class="nom"><img src="assets/logos/dolibridge.svg" alt="" width="44" height="44"><h3>DoliBridge</h3></div>
+<p>Vos clients, commandes, factures, paiements et remboursements arrivent seuls dans Dolibarr. Plus de ressaisie.</p>
+<ul class="liste"><li>Simulez avant d'envoyer</li><li>Renvoyez sans créer de doublon</li><li>Annulez vous-même, avec un avoir</li></ul>
+<p class="prix">80 € <small>une seule fois, par boutique</small></p>
+<p class="compat">PrestaShop 8.2 et 9, Dolibarr 20 à 24</p>
+<div class="actions"><a class="bouton" href="dolibridge/index.html">Découvrir DoliBridge</a></div></div>
+</article>
+
+<article class="fiche cartbridge">
+<div class="vue pile"><img src="assets/img/cartbridge-envoi.webp" width="1400" height="398" loading="lazy" alt="CartBridge après un envoi : boutique reliée à HubSpot, rien en attente"><img src="assets/img/cartbridge-commandes.webp" width="990" height="126" loading="lazy" alt="Deux commandes PrestaShop dans HubSpot, rattachées à leur contact"></div>
+<div class="texte"><div class="nom"><img src="assets/logos/cartbridge.svg" alt="" width="44" height="44"><h3>CartBridge</h3></div>
+<p>La synchronisation gratuite de HubSpot n'envoie que les clients. CartBridge envoie aussi les commandes et les paniers abandonnés.</p>
+<ul class="liste"><li>Reliez la boutique sans copier de clé</li><li>Relancez un panier avec son lien de reprise</li><li>Retirez tout de HubSpot avec un bouton</li></ul>
+<p class="prix">39 € <small>par mois et par boutique</small></p>
+<p class="compat">PrestaShop 1.7.8, 8 et 9</p>
+<div class="actions"><a class="bouton" href="cartbridge/index.html">Découvrir CartBridge</a></div></div>
+</article>
+
+<article class="fiche lightsearch">
+<div class="vue"><img src="assets/img/lightsearch-suggestions.webp" width="1280" height="656" loading="lazy" alt="Le client tape « cannapé » avec une faute : LightSearch affiche les canapés, avec image, prix et filtres"></div>
+<div class="texte"><div class="nom"><img src="assets/logos/lightsearch.svg" alt="" width="44" height="44"><h3>LightSearch</h3></div>
+<p>Vos clients trouvent le bon produit dès les premières lettres, même avec une faute de frappe.</p>
+<ul class="liste"><li>Images, prix et filtres dans les suggestions</li><li>Les recherches sans résultat vous sont signalées</li><li>En cas de panne, la recherche de PrestaShop reprend</li></ul>
+<p class="prix">Dès 25 € <small>par mois</small></p>
+<p class="compat">PrestaShop 8 et 9</p>
+<div class="actions"><a class="bouton" href="lightsearch/index.html">Découvrir LightSearch</a></div></div>
+</article>
+</div></section>
+
+<section class="bande gris"><div class="large">
+<div class="tete"><h2>Du bon sens, module après module</h2></div>
+<div class="principes">
+<div><h3>Simple d'abord</h3><p>Un module s'installe depuis PrestaShop et parle votre langue, pas celle des développeurs. Quand un réglage peut être évité, il l'est. Quand quelque chose bloque, l'écran dit quoi faire.</p></div>
+<div><h3>Vous gardez la main</h3><p>Ce que DoliBridge envoie se simule, se renvoie et s'annule. Ce que CartBridge crée dans HubSpot se retire. Si le moteur de LightSearch s'arrête, votre boutique cherche encore.</p></div>
+<div><h3>Le minimum, facturé honnêtement</h3><p>Pas d'actionnaires à enrichir, pas de millions de recherche et développement à rembourser. Le prix paie le travail, le support et, quand il y en a un, le serveur.</p></div>
+<div><h3>Mieux à chaque version</h3><p>Chaque retour est étudié, chaque correction est vérifiée sur une boutique d'essai avant de vous parvenir. Les boutiques pilotes passent en premier.</p></div>
+</div></div></section>
+
+<section class="bande" id="tarifs"><div class="large">
+<div class="tete"><h2>Un abonnement seulement quand un serveur tourne pour vous</h2>
+<p class="chapo">DoliBridge vit entièrement chez vous : vous le payez une fois. CartBridge et LightSearch ont besoin d'un serveur : leur prix est mensuel, et s'arrête quand vous le décidez.</p></div>
+<table class="empile"><thead><tr><th>Module</th><th>Prix par boutique</th><th>Ce qui est compris</th><th>Et ensuite</th></tr></thead><tbody>
+<tr><th scope="row"><a href="dolibridge/index.html">DoliBridge</a></th><td><span class="montant">80 €, une fois</span></td><td>12 mois de mises à jour et de support</td><td>15 € par an si vous voulez continuer à les recevoir. Sinon, le module marche toujours.</td></tr>
+<tr><th scope="row"><a href="cartbridge/index.html">CartBridge</a></th><td><span class="montant">39 € par mois</span></td><td>Le module, le serveur, les mises à jour, le support</td><td>Sans engagement.</td></tr>
+<tr><th scope="row"><a href="lightsearch/index.html">LightSearch Essentiel</a></th><td><span class="montant">25 € par mois</span></td><td>100 000 requêtes par mois, jusqu'à 10 000 produits</td><td>Sans engagement. Aucun dépassement facturé sans votre accord.</td></tr>
+<tr><th scope="row"><a href="lightsearch/index.html">LightSearch Pro</a></th><td><span class="montant">59 € par mois</span></td><td>1 000 000 de requêtes par mois, jusqu'à 50 000 produits</td><td>Sans engagement. Aucun dépassement facturé sans votre accord.</td></tr>
+</tbody></table>
+<p class="note">Prix pour les professionnels. TVA non applicable, art. 293 B du CGI : le prix affiché est le prix payé.</p>
+</div></section>
+
+<section class="bande pilote"><div class="large">
+<div class="tete"><h2>Je cherche 3 boutiques pilotes par module</h2>
+<p class="chapo">Un pilote n'est pas un cobaye, c'est un client partenaire. Vous utilisez le module gratuitement, vous me dites ce qui manque, et vos besoins passent en premier.</p></div>
+<div class="deux">
+<div><h3>Ce que vous recevez</h3><ul class="liste"><li>DoliBridge ou CartBridge gratuit pendant 3 mois, LightSearch pendant 1 mois</li><li>Une réponse écrite sous 2 jours ouvrés</li><li>Aucun engagement d'achat à la fin</li></ul></div>
+<div><h3>Ce que je vous demande</h3><ul class="liste"><li>Une vraie boutique, en activité</li><li>Un court retour écrit toutes les deux semaines</li><li>De la franchise, surtout quand quelque chose vous gêne</li></ul></div>
+</div>
+<div class="actions"><a class="bouton" href="pilotes.html">Voir comment se passe un pilote</a></div>
+</div></section>
+
+<section class="bande"><div class="large">
+<div class="tete"><h2>Avant de vous décider</h2></div>
+<details><summary>Qui est derrière Atout Modules ?</summary><div><p>David Grousseaud, ingénieur informatique. Je conçois les modules, je les teste et je réponds aux messages. <a href="a-propos.html">En savoir plus</a>.</p></div></details>
+<details><summary>Combien de boutiques utilisent déjà ces modules ?</summary><div><p>Ils sont testés et validés sur des boutiques d'essai, mais aucune boutique en activité ne les utilise encore. C'est le but des pilotes, et c'est pour cela qu'ils sont gratuits.</p></div></details>
+<details><summary>Que se passe-t-il si Atout Modules s'arrête ?</summary><div><p>DoliBridge continue de fonctionner : il ne dépend d'aucun serveur extérieur. Avec CartBridge, votre boutique tourne normalement et ce qui est dans HubSpot y reste. Avec LightSearch, la recherche d'origine de PrestaShop reprend.</p></div></details>
+<details><summary>Où passent les données de mes clients ?</summary><div><p>Avec DoliBridge, directement de votre boutique à votre Dolibarr. Avec CartBridge, par un serveur à Francfort qui efface les noms et les e-mails au bout de 30 jours. LightSearch ne reçoit aucun compte client ni aucune commande, seulement votre catalogue.</p></div></details>
+<details><summary>Comment acheter ?</summary><div><p>Écrivez-moi avec l'adresse de votre boutique et sa version de PrestaShop. Je vous réponds sous 2 jours ouvrés, avec la marche à suivre. Rien ne s'achète sur ce site.</p></div></details>
+</div></section>
 </main>
+<footer class="site"><div class="large">
+<div class="colonnes">
+<div><a class="marque" href="index.html"><img src="assets/logos/atout-modules.svg" alt="" width="36" height="36">Atout Modules</a>
+<p style="margin-top:14px;max-width:24em">Des modules PrestaShop simples, au prix juste, conçus et suivis par David Grousseaud, ingénieur informatique.</p></div>
+<div><h2>Modules</h2><ul><li><a href="dolibridge/index.html">DoliBridge</a></li><li><a href="cartbridge/index.html">CartBridge</a></li><li><a href="lightsearch/index.html">LightSearch</a></li></ul></div>
+<div><h2>Atout Modules</h2><ul><li><a href="index.html#tarifs">Tarifs</a></li><li><a href="pilotes.html">Boutiques pilotes</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></div>
+<div><h2>Écrire</h2><p><a href="mailto:support.atoutmodules@gmail.com">support.atoutmodules<wbr>@gmail.com</a><br>Réponse sous 2 jours ouvrés, du lundi au vendredi.</p></div>
+</div>
+<div class="legal"><p>David Grousseaud EI · Paris · SIREN 945 305 373 (RNE) · TVA non applicable, art. 293 B du CGI.</p>
+<p>Atout Modules est indépendant de PrestaShop, Dolibarr et HubSpot, dont les noms appartiennent à leurs propriétaires respectifs. Les captures montrent des boutiques et des clients fictifs.</p></div>
+</div></footer>
 </body>
 </html>
