@@ -1,6 +1,6 @@
 # Site Atout Modules
 
-Vitrine des modules PrestaShop d'Atout Modules et portfolio de David Grousseaud. Site statique, servi par GitHub Pages depuis `main`.
+Vitrine des modules PrestaShop d'Atout Modules. Site statique, servi par GitHub Pages depuis `main`.
 
 - `outils/contenu/` : le texte des pages. C'est ici qu'on modifie.
 - `python3 outils/construire.py` : reconstruit toutes les pages, `sitemap.xml` et `robots.txt`. Aucune dépendance.
