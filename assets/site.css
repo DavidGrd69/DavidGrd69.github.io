@@ -112,7 +112,6 @@ figure{margin:0}figure img,figure video{border:1px solid var(--trait);border-rad
 .lecture .sub{font-size:1.15rem;color:var(--gris)}.lecture .liens{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:28px}
 .travaux>li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:24px;padding-block:32px;border-top:1px solid var(--trait)}
 .travaux img{width:64px;height:64px}.travaux h3{margin-bottom:8px;font-size:1.5rem}.travaux p{color:var(--gris);max-width:44em}
-.travaux .tech{color:var(--encre);font-size:.97rem}
 /* pied */
 footer.site{background:var(--fond);padding-block:52px 36px;font-size:.96rem}
 footer.site .colonnes{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.5fr;gap:32px}
