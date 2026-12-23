@@ -3,102 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CartBridge – installation</title>
-<style>
-  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5c5c57; --accent:#2a5bd7; --line:#e2e2dc; --warn:#fff4d6; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#a3a39e; --accent:#7ea2ff; --line:#2e2e2b; --warn:#3a3214; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
-  h1 { font-size:1.8rem; margin:0 0 .25rem; } h2 { font-size:1.25rem; margin:2rem 0 .5rem; }
-  p.sub { color:var(--muted); margin:0 0 2rem; } a { color:var(--accent); }
-  table { border-collapse:collapse; width:100%; font-size:.95rem; } th, td { text-align:left; padding:.4rem .5rem; border-bottom:1px solid var(--line); vertical-align:top; }
-  .todo { background:var(--warn); padding:0 .25rem; }
-  figure { margin:1rem 0 1.5rem; } figure img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; }
-  figcaption { color:var(--muted); font-size:.9rem; }
-  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
-</style>
+<title>Installer CartBridge : la notice | Atout Modules</title>
+<meta name="description" content="Installer CartBridge, relier la boutique PrestaShop à HubSpot, comprendre les envois, retirer les données et désinstaller.">
+<link rel="canonical" href="https://davidgrd69.github.io/cartbridge/installation.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Atout Modules">
+<meta property="og:title" content="Installer CartBridge : la notice | Atout Modules">
+<meta property="og:description" content="Installer CartBridge, relier la boutique PrestaShop à HubSpot, comprendre les envois, retirer les données et désinstaller.">
+<meta property="og:url" content="https://davidgrd69.github.io/cartbridge/installation.html">
+<meta property="og:image" content="https://davidgrd69.github.io/assets/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/logos/atout-modules.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
-<main>
-<h1>CartBridge : installation</h1>
+<body class="cartbridge">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="large">
+<a class="marque" href="../index.html"><img src="../assets/logos/atout-modules.svg" alt="" width="36" height="36">Atout Modules</a>
+<nav class="menu" aria-label="Menu principal"><a href="../index.html#modules">Modules</a><a href="../index.html#tarifs">Tarifs</a><a href="../pilotes.html">Boutiques pilotes</a><a href="../a-propos.html">À propos</a></nav>
+<a class="bouton" href="mailto:support.atoutmodules+cartbridge@gmail.com">Me contacter</a>
+</div></header>
+<main id="contenu">
+<div class="lecture">
+<p class="liens"><a href="index.html">CartBridge</a><a href="installation.html">Notice</a><a href="confidentialite.html">Confidentialité</a></p>
+<h1>CartBridge : installation</h1>
 <p class="sub">Envoie les clients, les commandes et les paniers abandonnés de votre boutique PrestaShop vers votre CRM HubSpot.</p>
 
 <h2>Ce que fait CartBridge</h2>
-<p>La synchronisation gratuite fournie par HubSpot n'envoie que les clients. CartBridge envoie aussi :</p>
+<p>La synchronisation gratuite fournie par HubSpot n'envoie que les clients. CartBridge envoie aussi :</p>
 <ul>
-<li><strong>les clients</strong>, en contacts HubSpot, sans doublon (rapprochés par adresse e-mail) ;</li>
-<li><strong>les commandes</strong>, en objets Commande HubSpot rattachés au contact, avec montant, devise et étape ;</li>
-<li><strong>les paniers abandonnés</strong>, en objets Panier HubSpot, avec un lien de reprise sûr : il recharge le panier du client sans le connecter à son compte, et expire au bout de 7 jours ;</li>
-<li><strong>des cumuls sur le contact</strong> : nombre de commandes, montant total, dernière commande, dernier panier abandonné.</li>
+<li><strong>les clients</strong>, en contacts HubSpot, sans doublon (rapprochés par adresse e-mail) ;</li>
+<li><strong>les commandes</strong>, en objets Commande HubSpot rattachés au contact, avec montant, devise et étape ;</li>
+<li><strong>les paniers abandonnés</strong>, en objets Panier HubSpot, avec un lien de reprise sûr : il recharge le panier du client sans le connecter à son compte, et expire au bout de 7 jours ;</li>
+<li><strong>des cumuls sur le contact</strong> : nombre de commandes, montant total, dernière commande, dernier panier abandonné.</li>
 </ul>
-<p>Le sens est unique : de PrestaShop vers HubSpot. Rien n'est modifié dans votre boutique.</p>
+<p>Le sens est unique : de PrestaShop vers HubSpot. Rien n'est modifié dans votre boutique.</p>
 
 <h2>Prérequis</h2>
 <ul>
-<li>PrestaShop 1.7.8, 8 ou 9.</li>
+<li>PrestaShop 1.7.8, 8 ou 9 (1.6 sur demande). Testé et validé sur 1.7.8.11, 8.2.9 et 9.2.1.</li>
 <li>Un compte HubSpot (les objets Commande et Panier sont disponibles sur tous les comptes).</li>
 <li>Un accès administrateur à la boutique et au compte HubSpot.</li>
+<li>La devise de votre boutique dans votre compte HubSpot. Sinon, HubSpot peut afficher un montant en euros avec le signe d'une autre devise. Elle se règle dans <em>Paramètres › Paramètres par défaut du compte › Devise</em> : <em>Modifier la devise de l'entreprise</em> est possible sur tous les comptes, <em>Ajouter une devise</em> demande un abonnement Starter ou supérieur.</li>
 </ul>
 
 <h2>1. Installer le module</h2>
 <ol>
 <li>Dans l'administration PrestaShop, ouvrez <em>Modules › Gestionnaire de modules</em> et cliquez sur <em>Installer un module</em>.</li>
-<li>Déposez le fichier du module CartBridge (<code>cartbridge.zip</code>). PrestaShop affiche « Module installé ! » : cliquez sur <em>Configurer</em>.</li>
+<li>Déposez le fichier du module CartBridge (<code>cartbridge.zip</code>). PrestaShop affiche « Module installé ! » : cliquez sur <em>Configurer</em>.</li>
 </ol>
-<figure><img src="img/0-module-installe.png" alt="La fiche CartBridge dans le gestionnaire de modules, avec le bouton Configurer"><figcaption>CartBridge dans le gestionnaire de modules (PrestaShop 9.2.1).</figcaption></figure>
 
 <h2>2. Relier la boutique à HubSpot</h2>
 <ol>
 <li>Sur la page du module, cliquez sur <strong>Relier à HubSpot</strong>.</li>
 <li>HubSpot vous fait choisir le compte à relier (connectez-vous si demandé), puis vous demande d'accepter les accès (voir la liste ci-dessous).</li>
-<li>Vous revenez sur la page du module, qui affiche « Relié au compte HubSpot n° … ».</li>
+<li>Vous revenez sur la page du module, qui affiche « Relié au compte HubSpot n° … ».</li>
 </ol>
-<figure><img src="img/1-avant-liaison.png" alt="Page du module avant la liaison : une phrase et le bouton Relier à HubSpot"><figcaption>Avant la liaison.</figcaption></figure>
-<figure><img src="img/2-apres-liaison.png" alt="Page du module après la liaison : compte relié, dernier envoi, éléments en attente"><figcaption>Au retour de HubSpot : le compte relié, le dernier envoi et ce qui attend d'être envoyé.</figcaption></figure>
-<p>Pour relier la boutique à un autre compte HubSpot, cliquez sur <em>Changer de compte HubSpot</em> : HubSpot vous refait choisir le compte.</p>
-<p>Aucune clé ni aucun mot de passe n'est à copier : la liaison se fait par OAuth, et la boutique reçoit directement son propre secret.</p>
+<figure><img loading="lazy" src="../assets/img/cartbridge-avant.webp" alt="Page du module avant la liaison : une phrase et le bouton Relier à HubSpot"><figcaption>Avant la liaison.</figcaption></figure>
+<figure><img loading="lazy" src="../assets/img/cartbridge-relie.webp" alt="Page du module après la liaison : compte relié, dernier envoi, éléments en attente"><figcaption>Au retour de HubSpot : le compte relié et ce qui attend d'être envoyé.</figcaption></figure>
+<p>Pour relier la boutique à un autre compte HubSpot, cliquez sur <em>Changer de compte HubSpot</em> : HubSpot vous refait choisir le compte.</p>
+<p>Aucune clé ni aucun mot de passe n'est à copier : la liaison se fait par OAuth, et la boutique reçoit directement son propre secret.</p>
 
 <h2>Accès demandés à HubSpot</h2>
-<table>
+<div class="defile"><table>
 <tr><th>Accès</th><th>Pourquoi</th></tr>
-<tr><td>Contacts : lecture et écriture</td><td>Créer ou mettre à jour le contact de chaque client, sans doublon.</td></tr>
-<tr><td>Propriétés des contacts : lecture et écriture</td><td>Créer les champs CartBridge (cumuls, dernière commande, dernier panier).</td></tr>
-<tr><td>Commandes : lecture et écriture</td><td>Créer et mettre à jour les commandes, et éviter les doublons.</td></tr>
-<tr><td>Paniers : lecture et écriture</td><td>Créer et mettre à jour les paniers abandonnés.</td></tr>
-</table>
+<tr><td>Contacts : lecture et écriture</td><td>Créer ou mettre à jour le contact de chaque client, sans doublon.</td></tr>
+<tr><td>Propriétés des contacts : lecture et écriture</td><td>Créer les champs CartBridge (cumuls, dernière commande, dernier panier).</td></tr>
+<tr><td>Commandes : lecture et écriture</td><td>Créer et mettre à jour les commandes, et éviter les doublons.</td></tr>
+<tr><td>Paniers : lecture et écriture</td><td>Créer et mettre à jour les paniers abandonnés.</td></tr>
+</table></div>
 <p>CartBridge lit ces objets seulement pour retrouver ce qu'il a déjà envoyé. Il ne recopie rien de HubSpot vers PrestaShop.</p>
 
 <h2>3. Fonctionnement au quotidien</h2>
 <ul>
 <li>Chaque création ou modification de client, de commande ou de panier est mise en file dans la boutique.</li>
-<li>La file est envoyée au passage des visiteurs, au plus une fois par minute, sans ralentir les pages. Pour une boutique peu visitée, ouvrez <em>Options avancées</em> sur la page du module : vous y trouvez un lien à faire appeler toutes les 5 minutes par une tâche planifiée de votre hébergeur.</li>
-<li>Un panier est considéré comme abandonné au bout de 60 minutes sans commande.</li>
-<li>En cas d'indisponibilité, rien n'est perdu : la boutique renvoie plus tard, et le serveur ignore ce qu'il a déjà reçu.</li>
+<li>La file est envoyée au passage des visiteurs, au plus une fois par minute, sans ralentir les pages. Pour une boutique peu visitée, ouvrez <em>Options avancées</em> sur la page du module : vous y trouvez un lien à faire appeler toutes les 5 minutes par une tâche planifiée de votre hébergeur.</li>
+<li>Un panier est considéré comme abandonné au bout de 60 minutes sans commande. Seuls les paniers modifiés après la liaison sont envoyés : les paniers plus anciens de la boutique ne partent pas.</li>
+<li>En cas d'indisponibilité, les envois attendent dans la boutique et repartent plus tard, et le serveur ignore ce qu'il a déjà reçu. Si un envoi échoue encore, « Détail pour le support » donne le code à nous transmettre.</li>
 <li>Le bouton <em>Envoyer maintenant</em> force un envoi immédiat et dit ce qui est parti.</li>
-<li>Notre serveur se met en veille après un moment sans activité et met environ une minute à se réveiller : un premier envoi peut donc échouer, puis repartir tout seul.</li>
 </ul>
-<figure><img src="img/3-envoi.png" alt="Message 1 élément envoyé à HubSpot"><figcaption>Après <em>Envoyer maintenant</em>.</figcaption></figure>
-<figure><img src="img/4-envoi-serveur-endormi.png" alt="Message : le serveur CartBridge ne répond pas encore, nouvel essai automatique"><figcaption>Quand le serveur se réveille. « Détail pour le support » donne le code à nous transmettre si cela dure.</figcaption></figure>
+<figure><img loading="lazy" src="../assets/img/cartbridge-envoi.webp" alt="Message : 3 éléments envoyés à HubSpot"><figcaption>Après <em>Envoyer maintenant</em>.</figcaption></figure>
 
-<h2>Noms et e-mails : 30 jours, pas plus</h2>
-<p>Pour votre sécurité et la confidentialité de vos clients, CartBridge ne conserve les noms, les e-mails et le contenu des commandes et des paniers que 30 jours après leur réception, le temps de garantir l'envoi vers HubSpot. Au-delà, un envoi ne peut plus être renvoyé depuis CartBridge ; les données déjà envoyées restent dans votre compte HubSpot.</p>
+<h2>Noms et e-mails : 30 jours, pas plus</h2>
+<p>Pour votre sécurité et la confidentialité de vos clients, CartBridge ne conserve les noms, les e-mails et le contenu des commandes et des paniers que 30 jours après leur réception, le temps de garantir l'envoi vers HubSpot. Au-delà, un envoi ne peut plus être renvoyé depuis CartBridge ; les données déjà envoyées restent dans votre compte HubSpot.</p>
 <p>Notre serveur garde une trace technique pendant 12 mois et, tant que la boutique est reliée, les totaux par client, sans nom ni e-mail. Tout est effacé de notre serveur 30 jours après la désinstallation. Le détail est dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 
 <h2>Plusieurs boutiques, copies de test</h2>
-<p>Plusieurs boutiques peuvent être reliées au même compte HubSpot : leurs commandes et paniers restent distincts, et les cumuls d'un client s'additionnent. Si vous copiez la boutique (préproduction), la copie n'envoie rien tant que vous n'avez pas indiqué, sur la page du module, s'il s'agit d'une nouvelle boutique ou de la même.</p>
+<p>Plusieurs boutiques peuvent être reliées au même compte HubSpot : leurs commandes et paniers restent distincts, et les cumuls d'un client s'additionnent. Si vous copiez la boutique (préproduction), la copie n'envoie rien tant que vous n'avez pas indiqué, sur la page du module, s'il s'agit d'une nouvelle boutique ou de la même.</p>
 
 <h2>Déconnecter ou désinstaller</h2>
 <ul>
-<li><strong>Retirer de HubSpot ce que CartBridge a créé</strong> : en bas de la page du module, ouvrez <em>Retirer de HubSpot les données CartBridge</em>, cliquez sur <em>Retirer de HubSpot…</em>, puis sur <em>Oui, retirer de HubSpot</em>. Le retrait s'exécute sur notre serveur ; la page suit son avancement toute seule et affiche ce qui a été supprimé. Il supprime les commandes, paniers et champs créés par CartBridge, et les contacts qu'il a créés. Il vaut pour toutes les boutiques reliées au même compte HubSpot. Un contact que vous avez modifié vous-même dans HubSpot est conservé : seules les valeurs CartBridge en sont effacées. La liaison reste en place : ce que vos boutiques envoient ensuite est de nouveau créé dans HubSpot. Pour tout arrêter, déconnectez aussi l'app ou désinstallez le module.
-<figure><img src="img/5-retrait-confirmation.png" alt="Encadré de retrait avec la confirmation dans la page"><figcaption>La confirmation, dans la page.</figcaption></figure>
-<figure><img src="img/6-retrait-termine.png" alt="Retrait terminé, avec le détail de ce qui a été supprimé"><figcaption>Le résultat, sur le banc d'essai du 7 décembre 2026.</figcaption></figure></li>
-<li><strong>Déconnecter</strong> : dans HubSpot, ouvrez les paramètres, puis <em>Intégrations › Apps connectées</em>. Sur l'app CartBridge, cliquez sur <em>Actions › Désinstaller</em>, tapez « uninstall » et confirmez. La synchronisation s'arrête ; les données déjà envoyées restent dans HubSpot, sauf si vous les avez retirées avec le bouton ci-dessus.</li>
-<li><strong>Désinstaller le module</strong> : depuis le gestionnaire de modules PrestaShop. Le module prévient notre serveur, puis supprime sa file locale : ce qui n'était pas encore envoyé ne le sera pas. Faites <em>Envoyer maintenant</em> avant de désinstaller. Une réinstallation reprend la même liaison, sans doublon.</li>
+<li><strong>Retirer de HubSpot ce que CartBridge a créé</strong> : en bas de la page du module, ouvrez <em>Retirer de HubSpot les données CartBridge</em>, cliquez sur <em>Retirer de HubSpot…</em>, puis sur <em>Oui, retirer de HubSpot</em>. Le retrait s'exécute sur notre serveur ; la page suit son avancement toute seule et affiche ce qui a été supprimé. Il supprime les commandes, paniers et champs créés par CartBridge, et les contacts qu'il a créés. Il vaut pour toutes les boutiques reliées au même compte HubSpot. Un contact que vous avez modifié vous-même dans HubSpot est conservé : seules les valeurs CartBridge en sont effacées. La liaison reste en place : ce que vos boutiques envoient ensuite est de nouveau créé dans HubSpot. Pour tout arrêter, déconnectez aussi l'app ou désinstallez le module.
+<figure><img loading="lazy" src="img/5-retrait-confirmation.png" alt="Encadré de retrait avec la confirmation dans la page"><figcaption>La confirmation, dans la page.</figcaption></figure>
+<figure><img loading="lazy" src="img/6-retrait-termine.png" alt="Retrait terminé, avec le détail de ce qui a été supprimé"><figcaption>Le résultat, sur le banc d'essai du 7 décembre 2026.</figcaption></figure></li>
+<li><strong>Déconnecter</strong> : dans HubSpot, ouvrez les paramètres, puis <em>Intégrations › Apps connectées</em>. Sur l'app CartBridge, cliquez sur <em>Actions › Désinstaller</em>, tapez « uninstall » et confirmez. La synchronisation s'arrête ; les données déjà envoyées restent dans HubSpot, sauf si vous les avez retirées avec le bouton ci-dessus.</li>
+<li><strong>Désinstaller le module</strong> : depuis le gestionnaire de modules PrestaShop. Le module prévient notre serveur, puis supprime sa file locale : ce qui n'était pas encore envoyé ne le sera pas. Faites <em>Envoyer maintenant</em> avant de désinstaller. Par défaut, la désinstallation efface tout ce que CartBridge a écrit dans la boutique, liaison comprise : une réinstallation se relie de nouveau, comme une nouvelle boutique. Pour réinstaller sans relier de nouveau, cochez d'abord, dans <em>Options avancées</em>, <em>Garder la liaison avec HubSpot</em>, puis <em>Enregistrer</em> : seule la liaison est gardée, et la réinstallation reprend où elle en était, sans doublon. Les clients et commandes enregistrés pendant que le module est désinstallé ne sont pas envoyés.</li>
 </ul>
 
 <h2>Aide</h2>
-<p>Support par écrit : <a href="mailto:support.dgmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.dgmodules+cartbridge@gmail.com</a>.</p>
-<footer>CartBridge, édité par David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, 60 rue François Ier, 75008 Paris. <a href="../index.html">Tous les modules</a> · <a href="installation.html">Installation</a> · <a href="confidentialite.html">Confidentialité</a></footer>
+<p>Support par écrit : <a href="mailto:support.atoutmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.atoutmodules+cartbridge@gmail.com</a>. Réponse sous 2 jours ouvrés (du lundi au vendredi, hors jours fériés en France). N'envoyez ni mot de passe ni clé, et masquez les données de vos clients.</p>
+</div>
 </main>
+<footer class="site"><div class="large">
+<div class="colonnes">
+<div><a class="marque" href="../index.html"><img src="../assets/logos/atout-modules.svg" alt="" width="36" height="36">Atout Modules</a>
+<p style="margin-top:14px;max-width:24em">Des modules PrestaShop simples, au prix juste, conçus et suivis par David Grousseaud, ingénieur informatique.</p></div>
+<div><h2>Modules</h2><ul><li><a href="../dolibridge/index.html">DoliBridge</a></li><li><a href="../cartbridge/index.html">CartBridge</a></li><li><a href="../lightsearch/index.html">LightSearch</a></li></ul></div>
+<div><h2>Atout Modules</h2><ul><li><a href="../index.html#tarifs">Tarifs</a></li><li><a href="../pilotes.html">Boutiques pilotes</a></li><li><a href="../a-propos.html">À propos</a></li><li><a href="../mentions-legales.html">Mentions légales</a></li></ul></div>
+<div><h2>Écrire</h2><p><a href="mailto:support.atoutmodules+cartbridge@gmail.com">support.atoutmodules+cartbridge<wbr>@gmail.com</a><br>Réponse sous 2 jours ouvrés, du lundi au vendredi.</p></div>
+</div>
+<div class="legal"><p>David Grousseaud EI · Paris · SIREN 945 305 373 (RNE) · TVA non applicable, art. 293 B du CGI.</p>
+<p>Atout Modules est indépendant de PrestaShop, Dolibarr et HubSpot, dont les noms appartiennent à leurs propriétaires respectifs. Les captures montrent des boutiques et des clients fictifs.</p></div>
+</div></footer>
 </body>
 </html>
