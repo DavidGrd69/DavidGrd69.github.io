@@ -71,7 +71,9 @@ def page(infos, corps, sortie):
 <meta property="og:image" content="{SITE}assets/img/partage.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14213D">
+<link rel="icon" href="{r}favicon.ico" sizes="32x32">
 <link rel="icon" href="{r}assets/logos/atout-modules.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
 <link rel="stylesheet" href="{r}assets/site.css">
 {donnees}</head>
 <body class="{module}">

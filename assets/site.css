@@ -41,7 +41,7 @@ nav.menu a:hover,nav.menu a[aria-current]{background:var(--fond)}
 .carte:hover,.carte:focus-visible{transform:translateY(-30px);z-index:3}
 .carte .rang{font:700 1.5rem/1 "Inter Display",Inter,sans-serif;display:grid;gap:5px;justify-items:center;width:1.4em}
 .carte .rang svg{width:17px;height:18px}
-.carte>img{width:78%;margin:auto;}
+.carte>img{width:78%;margin:auto auto 10px}
 .carte b{font:700 1.18rem/1.2 "Inter Display",Inter,sans-serif}.carte small{font-size:.84rem;line-height:1.35}
 .reperes{border-bottom:1px solid var(--trait)}
 .reperes ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:28px}
