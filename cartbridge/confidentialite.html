@@ -31,7 +31,7 @@
 <div class="lecture">
 <p class="liens"><a href="index.html">CartBridge</a><a href="installation.html">Notice</a><a href="confidentialite.html">Confidentialité</a></p>
 <h1>CartBridge : politique de confidentialité</h1>
-<p class="sub">Dernière mise à jour : 22 décembre 2026.</p>
+<p class="sub">Dernière mise à jour : 26 décembre 2026.</p>
 
 <h2>Qui sommes-nous</h2>
 <p>CartBridge est édité par Atout Modules, nom commercial de David Grousseaud, entrepreneur individuel, SIRET 945 305 373 00017, domicilié au 60 rue François Ier, 75008 Paris. Contact : <a href="mailto:support.atoutmodules+cartbridge@gmail.com?subject=%5BCartBridge%5D%20">support.atoutmodules+cartbridge@gmail.com</a>.</p>
@@ -42,11 +42,12 @@
 <tr><th>Donnée</th><th>Usage</th><th>Où elle est conservée</th></tr>
 <tr><td>Nom, prénom, e-mail des clients</td><td>Créer ou mettre à jour le contact HubSpot</td><td>Transmis à HubSpot. Notre serveur en garde une copie pendant 30 jours.</td></tr>
 <tr><td>Numéro et date de création du compte client, inscription à la newsletter (oui ou non)</td><td>Reconnaître le client et décrire son compte</td><td>Reçus par notre serveur avec le client. Copie gardée 30 jours, sauf le numéro (voir « Durée de conservation »).</td></tr>
-<tr><td>Commandes : référence, montants (total, produits, port, remises), devise, état, date</td><td>Créer la commande HubSpot et calculer les cumuls du contact</td><td>Transmise à HubSpot. Notre serveur garde une copie du contenu pendant 30 jours, et plus longtemps les numéros de commande et les cumuls (voir « Durée de conservation »).</td></tr>
-<tr><td>Paniers sans commande des 30 derniers jours, pour les clients identifiés : montant, devise, date, lien de reprise</td><td>Créer le panier HubSpot</td><td>Transmis à HubSpot. Notre serveur garde la dernière liste de paniers envoyée par la boutique (avec le nom, l'e-mail du client et le lien de reprise), remplacée à chaque envoi. Un panier en est effacé au bout de 30 jours.</td></tr>
+<tr><td>Commandes : référence, montants (total, produits, port, remises), devise, état, date, produits achetés (nom, référence, quantité, prix)</td><td>Créer la commande HubSpot et calculer les cumuls du contact</td><td>Transmise à HubSpot. Notre serveur garde une copie du contenu pendant 30 jours, et plus longtemps les numéros de commande et les cumuls (voir « Durée de conservation »).</td></tr>
+<tr><td>Paniers sans commande des 30 derniers jours, pour les clients identifiés : montant, devise, date, produits (nom, référence, quantité, prix), lien de reprise</td><td>Créer le panier HubSpot</td><td>Transmis à HubSpot. Notre serveur garde la dernière liste de paniers envoyée par la boutique (avec le nom, l'e-mail du client et le lien de reprise), remplacée à chaque envoi. Un panier en est effacé au bout de 30 jours.</td></tr>
 <tr><td>Jetons d'accès HubSpot</td><td>Écrire dans votre compte HubSpot</td><td>Chiffrés sur notre serveur.</td></tr>
 <tr><td>Trace technique des envois : numéros internes, boutique, type, dates, résultat</td><td>Éviter les doublons et rechercher la cause d'un problème</td><td>Sur notre serveur, 12 mois, sans nom ni e-mail.</td></tr>
 </table></div>
+<p>L'inscription à la newsletter est transmise comme simple information : CartBridge ne modifie jamais l'abonnement aux e-mails dans HubSpot.</p>
 <p>CartBridge ne lit pas les autres données de votre compte HubSpot, ne vend aucune donnée et n'utilise aucun traceur publicitaire.</p>
 
 <h2>Hébergement et sous-traitants</h2>
@@ -60,7 +61,7 @@
 <h2>Durée de conservation</h2>
 <p>Pour votre sécurité et la confidentialité de vos clients, CartBridge ne conserve les noms, les e-mails et le contenu des commandes et des paniers que 30 jours après leur réception, le temps de garantir l'envoi vers HubSpot. Au-delà, un envoi ne peut plus être renvoyé depuis CartBridge ; les données déjà envoyées restent dans votre compte HubSpot.</p>
 <ul>
-<li><strong>30 jours</strong> : les noms, les e-mails, le contenu des commandes et des paniers, les liens de reprise et le texte des messages d'erreur. Ils sont effacés de notre serveur 30 jours après leur réception, même si l'envoi à HubSpot n'a pas abouti.</li>
+<li><strong>30 jours</strong> : les noms, les e-mails, le contenu des commandes et des paniers, produits compris, les liens de reprise et le texte des messages d'erreur. Ils sont effacés de notre serveur 30 jours après leur réception, même si l'envoi à HubSpot n'a pas abouti.</li>
 <li><strong>12 mois</strong> : la trace technique des envois, sans nom ni e-mail. Elle contient des numéros (événement, client, commande, panier, objet HubSpot), la boutique, le type, les dates et le résultat.</li>
 <li><strong>Tant que la boutique est reliée</strong> : la correspondance entre les numéros de la boutique et ceux de HubSpot, qui évite les doublons, et les cumuls par client (nombre de commandes, montant total, dernière commande, dernier panier). Le client y est désigné par une empreinte de son e-mail (SHA-256), pas par l'e-mail lui-même.</li>
 <li><strong>Après la désinstallation</strong> du module ou de l'app HubSpot : toutes les données de la boutique sont effacées de notre serveur 30 jours plus tard.</li>
